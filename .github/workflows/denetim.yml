@@ -2,7 +2,7 @@
 #  - trigger is pull_request (and push to main) only; never the "_target" variant: that one runs untrusted code with secrets
 #  - permissions: contents: read only; no secrets, no GPU, no model downloads, no network use by the checks
 #  - every third-party action is pinned to a full commit SHA (a tag can be moved); Dependabot updates the SHAs
-#  - REPORT MODE for the first two weeks (continue-on-error): the check reports but does not block; remove that line after
+#  - ENFORCED (report mode ended 2026-12-22, after clean runs): a failing check fails the run
 #  - runs the same command a contributor runs locally: python -I -X utf8 scripts/denetim.py --hizli
 name: denetim
 
@@ -29,6 +29,5 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.11"
-      - name: Quick checks (report mode)
-        continue-on-error: true
+      - name: Quick checks
         run: python -I -X utf8 scripts/denetim.py --hizli
