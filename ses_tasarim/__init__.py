@@ -4,7 +4,7 @@ Turkish voice design and reference-based reading with VoxCPM2 on a 4 GB GPU (aud
 """
 import sys
 
-__version__ = "0.3.1"
+__version__ = "0.3.2"
 
 
 def utf8_cikti() -> None:

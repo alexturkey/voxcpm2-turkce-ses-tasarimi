@@ -3,6 +3,7 @@
 ## Yayımlanmamış / Unreleased
 
 **TR**
+- Web arayüzü başlığındaki sürüm artık son sürümle aynı (v0.3.2; v0.3.1 kalmıştı).
 - `kur.ps1` bir hatayla durunca artık sıradaki adımları yazar (yeniden çalıştırma, `tani.ps1 -Hata`, sık hatalar, issue); hata iletisinin kendisi değişmedi.
 - CI: rapor modu bitti; `.github/workflows/denetim.yml` içindeki bir kontrol kalırsa koşu artık kırmızı olur.
 - Kurulum betikleri artık yalnız 64-bit Python 3.10-3.13 kabul eder. `kur.ps1` `PythonBul` önce `py -3.12`, `-3.13`, `-3.11`, `-3.10` dener, sonra `py -3`, `python`, `python3`; 3.14+ (numpy için hazır paket yok, pip derlemeye çalışıp `Unknown compiler(s)` ile düşüyordu), 3.9 ve 32-bit elenir, hata bulunan ama reddedilen sürümü yazar. Birden çok Python kuruluysa `py -3` 3.15 verse bile 3.12 seçilir.
@@ -16,6 +17,7 @@
 - Ajan karşılama (kit KL-23): `AGENTS_HIZLI.md` ve `AGENTS.md` tepesinde "önce bunu yap" bloğu (önce `scripts\tani.ps1`, git dışı `DURUM.md` defteri, ASLA/ÖNCE SOR listeleri, aynı hata iki kez dur); `tani.ps1`'e salt okur SAPMA bölümü; README'lere "ajanınıza verin" cümlesi (30 dil); `AGENTS.md` uzun satırları bölündü. Kalite ve üretim davranışı değişmedi.
 
 **EN**
+- The version in the web UI header now matches the latest release (v0.3.2; it still said v0.3.1).
 - When `kur.ps1` stops on an error it now prints the next steps (re-run, `tani.ps1 -Hata`, common errors, issues); the error message itself is unchanged.
 - CI: the report-only period is over; a failing check in `.github/workflows/denetim.yml` now fails the run.
 - The installers now accept only 64-bit Python 3.10-3.13. `kur.ps1` `PythonBul` tries `py -3.12`, `-3.13`, `-3.11`, `-3.10` first, then `py -3`, `python`, `python3`; 3.14+ (no numpy wheels, pip fell back to a source build and failed with `Unknown compiler(s)`), 3.9 and 32-bit are skipped and the error names the rejected version it found. With several Pythons installed, 3.12 is picked even when `py -3` reports 3.15.
