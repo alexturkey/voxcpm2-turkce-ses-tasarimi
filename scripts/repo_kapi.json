@@ -1,6 +1,6 @@
 {
   "_not": "voxcpm2-turkce-ses-tasarimi icin kit ayar dosyasi (bakim turu 2026-11-23). Kapi betikleri (scripts/*.py) simdilik kendi sabitlerini tasir; bu dosya kit_denetle ve kit_doldur icin kimlik, kurulu parcalar ve gerekceli atlamalari tutar.",
-  "kit_surumu": 2,
+  "kit_surumu": 3,
   "kurulu_parcalar": {
     "K-03": 2,
     "KL-01": 2,
