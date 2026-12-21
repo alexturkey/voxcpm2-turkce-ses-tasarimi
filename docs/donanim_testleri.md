@@ -4,13 +4,15 @@
 süresidir (küçük = hızlı); ölçenin kendi ölçümüdür, karşılaştırmalı bir hız testi değildir. Kalite her satırda aynı:
 16 adım, cfg 2.0. Kendi kartında denedin mi? [Donanım test raporu formunu](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=donanim-testi.yml)
 doldur, satırın adınla buraya eklensin. Intel dahili grafikte (HD Graphics 630) kendimiz denedik; **Intel Arc'tan henüz
-rapor yok**, yeni v0.3.1 Vulkan paketleri AMD'de de henüz denenmedi. İlk raporlar çok değerli olur ([#6](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/6)).
+rapor yok**. AMD denemesi eski bir sürümle yapıldı (v0.1.1, tabloda);
+güncel v0.3.2 Vulkan paketleri AMD'de henüz denenmedi. İlk raporlar çok değerli olur ([#6](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/6)).
 
 **EN:** Every row is a run on a real machine. Speed is the compute time per 1 second of speech (lower = faster), as
 measured by the reporter; it is not a side-by-side benchmark. Quality is the same in every row: 16 steps, cfg 2.0.
 Tried it on your GPU? Fill in the [hardware test report form](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=donanim-testi.yml)
 and your row is added here with your name. We tested Intel integrated graphics (HD Graphics 630) ourselves; **there is
-no Intel Arc report yet**, and the new v0.3.1 Vulkan packages have not been tried on AMD yet. First reports would help a
+no Intel Arc report yet**. The AMD run in the table used an older release (v0.1.1); the current v0.3.2 Vulkan packages
+have not been tried on AMD yet. First reports would help a
 lot ([#6](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/6)).
 
 | Kart / GPU | İşletim sistemi / OS | Backend | Sürüm / Version | Hız / Speed (1 sn ses / 1 s speech) | Ne çalıştı / What worked | Raporlayan / Reported by | Kaynak / Source |
