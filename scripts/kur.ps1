@@ -21,6 +21,18 @@ param(
 $ErrorActionPreference = "Stop"
 $ProgressPreference = "SilentlyContinue"
 try { [Console]::OutputEncoding = New-Object Text.UTF8Encoding $false } catch {}   # Türkçe harfler log dosyasında bozulmasın
+# Hata anında "şimdi ne yapmalı" bloğu; hata iletisi PowerShell'ce aynen basılır (break). Blokta kullanıcı adı ve yol yoktur.
+# On any terminating error print the next steps (no user name, no paths), then let PowerShell report the error and stop.
+trap {
+    Write-Host ""
+    Write-Host "== ŞİMDİ NE YAPMALI / WHAT TO DO NOW"
+    Write-Host "  1. Aynı komutu yeniden çalıştırmak güvenlidir: biten adımlar atlanır. / Re-running the same command is safe: finished steps are skipped."
+    Write-Host "  2. Tanı / diagnose:  powershell -NoProfile -ExecutionPolicy Bypass -File scripts\tani.ps1 -Hata `"<hata iletisinden bir parça / part of the error message>`""
+    Write-Host "  3. Sık hatalar / common errors:  docs\SIK_HATALAR.md"
+    Write-Host "  4. Çözülmezse issue açın, scripts\tani.ps1 çıktısını ekleyin / if it persists, open an issue with the output of scripts\tani.ps1:"
+    Write-Host "     https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues"
+    break
+}
 $known = @("model", "cuda", "hazir", "kaynak", "derle", "python", "ayar", "kontrol")
 $Adim = @($Adim | ForEach-Object { $_ -split "," } | ForEach-Object { $_.Trim().ToLower() } | Where-Object { $_ })
 if ($Adim.Count -eq 0) {

@@ -153,5 +153,18 @@ class BetikKurallari(unittest.TestCase):
         self.assertTrue(self.kod.index("PIP_CACHE_DIR") < self.kod.index("-m pip install"), "yönlendirme pip'ten önce")
 
 
+@unittest.skipUnless(sys.platform == "win32", "Windows PowerShell")
+class HataAniYonlendirme(unittest.TestCase):
+    def test_hata_aninda_siradaki_adim_yazilir_ve_hata_korunur(self):
+        r = subprocess.run([PS, "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(KUR_PS1), "-Adim", "bozuk"],   # ilk kontrolde düşer: indirme yok
+                           capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=120)
+        cikti = r.stdout + r.stderr
+        self.assertNotEqual(r.returncode, 0, cikti)
+        self.assertIn("'bozuk'", cikti)
+        blok = r.stdout[r.stdout.index("WHAT TO DO NOW"):].split("/issues")[0]
+        self.assertIn("scripts\\tani.ps1 -Hata", blok)
+        self.assertNotRegex(blok, r"(?i)[a-z]:\\|users[\\/]")   # blokta kullanıcıya özel yol yok
+
+
 if __name__ == "__main__":
     unittest.main()
