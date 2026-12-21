@@ -261,7 +261,7 @@ docs/test_seti/cumleler.txt  shared Turkish test set (CC0; digit sentences need 
 CONTRIBUTING.md   how to contribute (starter issues #5-#8, first PR in 5 steps, PR rules); SECURITY.md private reporting; PRIVACY.md, SUPPORT.md
 AGENTS_HIZLI.md, llms.txt, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md, .aider.conf.yml: agent entry points (only AGENTS.md holds the rules)
 docs/hata_imzalari.json + docs/SIK_HATALAR.md: stable error codes (SES-E-...)
-.github/          ISSUE_TEMPLATE (install problem form, Discussions link), pull_request_template.md, dependabot.yml, release.yml, workflows/denetim.yml (report mode)
+.github/          ISSUE_TEMPLATE (install problem form, Discussions link), pull_request_template.md, dependabot.yml, release.yml, workflows/denetim.yml (a failing check fails the run)
 ayarlar.example.json, requirements.txt, LICENSE (Apache-2.0), THIRD_PARTY.md, ETHICS.md
 ```
 
