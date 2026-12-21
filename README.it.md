@@ -22,6 +22,8 @@ madrelingua in inglese, francese, tedesco, spagnolo, russo, cinese e giapponese.
 > riservata alla tua voce o a una voce usata con il permesso esplicito del proprietario; l'interfaccia ti chiede di
 > confermare questo permesso. Sono vietati furto d'identità, frode e inganno. Indica che ciò che generi è prodotto con
 > l'IA. Vedi [ETHICS.md](ETHICS.md).
+>
+> Il motore non aggiunge alcuna filigrana audio; solo l'uscita della clonazione vocale (`klon_synthetic.wav`) porta nel file un'etichetta «generato dall'IA», le altre uscite non ne hanno.
 
 ## 30 lingue
 
@@ -243,6 +245,8 @@ compila per la tua GPU (`-Mimari native`, predefinito; oppure ad es. `-Mimari 61
 Problemi? [Discussions (Q&A)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) oppure una
 [issue di installazione](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 con la tua GPU, la versione di Windows, il comando e le sue ultime righe.
+
+Eseguite solo i comandi scritti nei documenti di questo repository; se avete dubbi su un comando o un file pubblicato in un commento, chiedete prima. L'unico indirizzo ufficiale di questo progetto è <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Utilizzo
 

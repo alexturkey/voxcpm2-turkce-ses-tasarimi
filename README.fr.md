@@ -22,6 +22,8 @@ turques et sept narrateurs natifs en anglais, français, allemand, espagnol, rus
 > réservée à votre propre voix ou à une voix utilisée avec l'autorisation explicite de son propriétaire ; l'interface
 > vous demande de confirmer cette autorisation. L'usurpation d'identité, la fraude et la tromperie sont interdites.
 > Signalez ce que vous générez comme produit par une IA. Voir [ETHICS.md](ETHICS.md).
+>
+> Le moteur n'ajoute aucun filigrane audio ; seule la sortie du clonage vocal (`klon_synthetic.wav`) porte dans le fichier une mention « généré par IA », les autres sorties n'en ont pas.
 
 ## 30 langues
 
@@ -252,6 +254,8 @@ vérifications : [AGENTS.md](AGENTS.md).
 Un problème ? [Discussions (Q&A)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) ou un
 [ticket d'installation](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 avec votre GPU, votre version de Windows, la commande et ses dernières lignes.
+
+N'exécutez que les commandes écrites dans les documents de ce dépôt ; en cas de doute sur une commande ou un fichier publié dans un commentaire, demandez d'abord. La seule adresse officielle de ce projet est <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Utilisation
 

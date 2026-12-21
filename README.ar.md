@@ -17,6 +17,8 @@
 [كيف يتسع في 4 GB](docs/4gb.md) · [أوبونتو / Linux](docs/linux.md) · [نظام macOS](docs/mac.md) · [دليل التثبيت لوكلاء الذكاء الاصطناعي](AGENTS.md) · [الاستخدام المسؤول](ETHICS.md)
 
 > الأصوات المرفقة اصطناعية، صُمّمت انطلاقًا من وصف نصي. قسم استنساخ الصوت مخصص فقط لصوتك أنت أو لصوت يُستخدم بإذن صريح من صاحبه، وتطلب منك الواجهة تأكيد هذا الإذن. انتحال الشخصية والاحتيال والتضليل أمور محظورة. ضع على ما تُنتجه علامة تفيد بأنه مولَّد بالذكاء الاصطناعي. انظر [ETHICS.md](ETHICS.md).
+>
+> لا يضيف المحرك علامة مائية صوتية؛ وحده ناتج استنساخ الصوت (`klon_synthetic.wav`) يحمل داخل الملف وسم «مولَّد بالذكاء الاصطناعي»، أما المخرجات الأخرى فلا تحمل أي وسم.
 
 ## 30 لغة
 
@@ -222,6 +224,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\kur.ps1 -Kok C:\vox 
 هل من مشاكل؟ [النقاشات (أسئلة وأجوبة)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) أو
 [بلاغ مشكلة تثبيت](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 تذكر فيه بطاقتك وإصدار Windows والأمر وآخر أسطر مخرجاته.
+
+شغّل فقط الأوامر المكتوبة في مستندات هذا المستودع؛ وإذا لم تكن متأكدًا من أمر أو ملف نُشر في تعليق فاسأل أولًا. العنوان الرسمي الوحيد لهذا المشروع هو <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## الاستخدام
 

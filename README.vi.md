@@ -20,6 +20,8 @@ người dẫn chuyện bản ngữ tiếng Anh, Pháp, Đức, Tây Ban Nha, Ng
 > Các giọng đi kèm là giọng tổng hợp, được thiết kế từ một đoạn mô tả bằng văn bản. Phần nhân bản giọng chỉ dành cho
 > giọng của chính bạn hoặc giọng đã được chủ sở hữu cho phép rõ ràng; giao diện sẽ yêu cầu bạn xác nhận sự cho phép đó.
 > Nghiêm cấm mạo danh, lừa đảo và gây hiểu lầm. Hãy ghi rõ nội dung bạn tạo ra là do AI tạo. Xem [ETHICS.md](ETHICS.md).
+>
+> Bộ máy không chèn thủy vân âm thanh; chỉ đầu ra nhân bản giọng nói (`klon_synthetic.wav`) có nhãn "do AI tạo" bên trong tệp, các đầu ra khác không có.
 
 ## 30 ngôn ngữ
 
@@ -233,6 +235,8 @@ nvcc lỗi với đường dẫn dài. Hướng dẫn từng bước kèm kiểm
 Gặp vấn đề? [Discussions (Q&A)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) hoặc một
 [issue cài đặt](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 kèm GPU, phiên bản Windows, lệnh đã chạy và những dòng cuối của nó.
+
+Chỉ chạy các lệnh được viết trong tài liệu của kho mã này; nếu chưa chắc về một lệnh hay tệp đăng trong bình luận, hãy hỏi trước. Địa chỉ chính thức duy nhất của dự án này là <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Sử dụng
 

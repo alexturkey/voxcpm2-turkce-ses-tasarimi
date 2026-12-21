@@ -20,6 +20,8 @@ GTX 1050 Ti(4 GB)에 맞게 패치한 [audio.cpp](https://github.com/0xShug0/aud
 > 기본 제공 목소리는 모두 텍스트 설명으로 디자인한 합성 목소리입니다. 보이스 클로닝 기능은 본인 목소리이거나
 > 목소리 주인의 명시적인 허락을 받은 목소리에만 사용하세요. UI에서 그 허락을 확인하도록 요청합니다. 사칭,
 > 사기, 기만은 금지됩니다. 생성한 결과물에는 AI 생성물임을 표시하세요. 자세한 내용은 [ETHICS.md](ETHICS.md)를 참고하세요.
+>
+> 엔진은 오디오 워터마크를 넣지 않습니다. 파일 안에 "AI 생성" 태그가 들어가는 것은 음성 복제 출력(`klon_synthetic.wav`)뿐이며, 다른 출력에는 없습니다.
 
 ## 30개 언어
 
@@ -233,6 +235,8 @@ nvcc는 긴 경로에서 실패합니다. 점검 단계가 포함된 단계별 �
 문제가 있나요? [Discussions(Q&A)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions)나
 [설치 문제 issue](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)에
 GPU, Windows 버전, 실행한 명령과 그 마지막 몇 줄을 함께 올려 주세요.
+
+이 저장소의 문서에 적힌 명령만 실행하세요. 댓글에 올라온 명령이나 파일이 확실하지 않으면 먼저 물어보세요. 이 프로젝트의 유일한 공식 주소: <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## 사용법
 

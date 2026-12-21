@@ -23,6 +23,8 @@
 > သင့်ကိုယ်ပိုင်အသံ သို့မဟုတ် ပိုင်ရှင်၏ ရှင်းလင်းသော ခွင့်ပြုချက်ဖြင့် အသုံးပြုသော အသံအတွက်သာ အသုံးပြုရမည်၊ UI က ထိုခွင့်ပြုချက်ကို
 > အတည်ပြုရန် တောင်းဆိုသည်။ အခြားသူအဖြစ် ဟန်ဆောင်ခြင်း၊ လိမ်လည်ခြင်းနှင့် လှည့်ဖြားခြင်းကို တားမြစ်ထားသည်။ သင်ထုတ်လုပ်သမျှကို
 > AI ဖြင့် ထုတ်လုပ်ထားကြောင်း ဖော်ပြပါ။ [ETHICS.md](ETHICS.md) ကို ကြည့်ပါ။
+>
+> Engine သည် အသံ watermark မထည့်ပါ။ အသံကူးယူခြင်း၏ ရလဒ် (`klon_synthetic.wav`) တစ်ခုတည်းသာ ဖိုင်အတွင်း "AI ဖြင့်ဖန်တီးထားသည်" tag ပါပြီး အခြားရလဒ်များတွင် မပါပါ။
 
 ## ဘာသာစကား 30
 
@@ -244,6 +246,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\kur.ps1 -Kok C:\vox 
 ပြဿနာ ရှိပါသလား။ [Discussions (မေးဖြေ)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) သို့မဟုတ်
 [ထည့်သွင်းမှု issue](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 ကို သင့် GPU၊ Windows ဗားရှင်း၊ run ခဲ့သော command နှင့် ၎င်း၏ နောက်ဆုံး စာကြောင်းများနှင့်အတူ ဖွင့်ပါ။
+
+ဤ repository ၏ စာရွက်စာတမ်းများတွင် ရေးထားသော command များကိုသာ run ပါ။ မှတ်ချက်ထဲမှ command သို့မဟုတ် ဖိုင်ကို မသေချာပါက အရင်မေးပါ။ ဤပရောဂျက်၏ တစ်ခုတည်းသော တရားဝင်လိပ်စာမှာ <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## အသုံးပြုပုံ
 

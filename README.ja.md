@@ -20,6 +20,8 @@ GTX 1050 Ti（4 GB）に収まるようパッチを当てた [audio.cpp](https:/
 > 同梱のボイスはすべて、テキストの説明からデザインした合成音声です。ボイスクローン機能は、ご自身の声、または
 > 声の持ち主から明示的な許可を得た声にのみ使用してください。UI ではその許可の確認を求められます。なりすまし、
 > 詐欺、欺瞞行為は禁止です。生成したものには AI 生成であることを明記してください。詳しくは [ETHICS.md](ETHICS.md) をご覧ください。
+>
+> エンジンは音声の電子透かしを付けません。ファイル内に「AI生成」のタグが入るのは音声クローンの出力（`klon_synthetic.wav`）だけで、ほかの出力にはありません。
 
 ## 30 言語
 
@@ -233,6 +235,8 @@ nvcc は長いパスで失敗します。チェック付きの手順：[AGENTS.m
 困ったときは [Discussions（Q&A）](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) か、
 [インストールの issue](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 に、GPU、Windows のバージョン、実行したコマンドとその最後の数行を添えて投稿してください。
+
+このリポジトリの文書に書かれたコマンドだけを実行してください。コメントに書かれたコマンドやファイルに確信が持てないときは、先に質問してください。このプロジェクトの唯一の公式アドレス： <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## 使い方
 

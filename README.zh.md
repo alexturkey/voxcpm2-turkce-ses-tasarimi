@@ -18,6 +18,8 @@
 
 > 内置声音均为合成声音，由文字描述设计而成。声音克隆功能只能用于你本人的声音，或已获得声音所有者明确许可的声音；
 > 界面会要求你确认这一许可。禁止冒充他人、欺诈和欺骗。请将生成的内容标注为 AI 生成。详见 [ETHICS.md](ETHICS.md)。
+>
+> 引擎不添加音频水印；只有声音克隆的输出（`klon_synthetic.wav`）在文件内带有"AI 生成"标签，其他输出没有。
 
 ## 30 种语言
 
@@ -228,6 +230,8 @@ nvcc 在长路径下会失败。带检查步骤的分步说明：[AGENTS.md](AGE
 遇到问题？请到 [Discussions（问答）](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) 提问，或提交
 [安装问题 issue](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)，
 并附上你的 GPU、Windows 版本、所用命令及其最后几行输出。
+
+只运行本仓库文档中写明的命令；如果对评论中发布的命令或文件没有把握，请先提问。本项目唯一的官方地址： <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## 使用
 

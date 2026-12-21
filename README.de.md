@@ -23,6 +23,8 @@ Chinesisch und Japanisch.
 > nur für die eigene Stimme oder eine Stimme gedacht, deren Inhaber ausdrücklich zugestimmt hat; die Oberfläche lässt
 > dich diese Erlaubnis bestätigen. Identitätsanmaßung, Betrug und Täuschung sind verboten. Kennzeichne Erzeugtes als
 > KI-generiert. Siehe [ETHICS.md](ETHICS.md).
+>
+> Die Engine fügt kein Audio-Wasserzeichen hinzu; nur die Ausgabe des Stimmklonens (`klon_synthetic.wav`) trägt in der Datei die Kennzeichnung „KI-generiert“, andere Ausgaben haben keine.
 
 ## 30 Sprachen
 
@@ -246,6 +248,8 @@ kurz (`C:\vox`): nvcc scheitert an langen Pfaden. Schritt für Schritt mit Prüf
 Probleme? [Discussions (Q&A)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) oder ein
 [Installations-Issue](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 mit deiner GPU, Windows-Version, dem Befehl und seinen letzten Zeilen.
+
+Führen Sie nur die Befehle aus, die in den Dokumenten dieses Repositorys stehen; wenn Sie bei einem Befehl oder einer Datei aus einem Kommentar unsicher sind, fragen Sie zuerst. Die einzige offizielle Adresse dieses Projekts ist <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Verwendung
 

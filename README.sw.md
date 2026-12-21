@@ -22,6 +22,8 @@ wasimulizi saba wazawa wa Kiingereza, Kifaransa, Kijerumani, Kihispania, Kirusi,
 > yako mwenyewe tu, au sauti inayotumiwa kwa ruhusa ya wazi ya mmiliki wake; kiolesura kinakuomba uthibitishe ruhusa hiyo.
 > Kuiga watu wengine, ulaghai na udanganyifu ni marufuku. Weka alama kwamba ulichotengeneza kimetengenezwa na AI. Tazama
 > [ETHICS.md](ETHICS.md).
+>
+> Injini haiongezi alama ya maji ya sauti; ni matokeo ya kuiga sauti (`klon_synthetic.wav`) pekee yanayobeba lebo ya "imetengenezwa na AI" ndani ya faili, mengine hayana.
 
 ## Lugha 30
 
@@ -242,6 +244,8 @@ kujenga kwa ajili ya GPU yako (`-Mimari native`, chaguo-msingi; au mfano `-Mimar
 Matatizo? [Discussions (Maswali na Majibu)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) au
 [tatizo la usakinishaji (issue)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 pamoja na GPU yako, toleo la Windows, amri uliyoendesha na mistari yake ya mwisho.
+
+Endesha tu amri zilizoandikwa katika hati za hazina hii; ukiwa na shaka kuhusu amri au faili iliyowekwa kwenye maoni, uliza kwanza. Anwani pekee rasmi ya mradi huu ni <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Matumizi
 

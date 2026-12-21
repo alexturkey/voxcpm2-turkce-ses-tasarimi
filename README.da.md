@@ -22,6 +22,8 @@ fortællere med engelsk, fransk, tysk, spansk, russisk, kinesisk og japansk som 
 > egen stemme eller en stemme, der bruges med ejerens udtrykkelige tilladelse; brugerfladen beder dig bekræfte denne
 > tilladelse. Efterligning, svindel og vildledning er forbudt. Mærk det, du genererer, som AI-genereret. Se
 > [ETHICS.md](ETHICS.md).
+>
+> Motoren tilføjer intet lydvandmærke; kun output fra stemmekloning (`klon_synthetic.wav`) har et "AI-genereret"-mærke inde i filen, de øvrige output har intet.
 
 ## 30 sprog
 
@@ -240,6 +242,8 @@ fejler ved lange stier. Trin for trin med kontroller: [AGENTS.md](AGENTS.md).
 Problemer? [Discussions (spørgsmål og svar)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) eller et
 [installationsissue](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 med din GPU, Windows-version, kommandoen og dens sidste linjer.
+
+Kør kun de kommandoer, der står i dette repositorys dokumenter; er du i tvivl om en kommando eller fil fra en kommentar, så spørg først. Projektets eneste officielle adresse er <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Brug
 

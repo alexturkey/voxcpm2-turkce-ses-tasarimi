@@ -24,6 +24,8 @@ kiina tai japani.
 > omalle äänellesi tai äänelle, jonka käyttöön omistaja on antanut nimenomaisen luvan; käyttöliittymä pyytää sinua
 > vahvistamaan luvan. Toisena esiintyminen, petokset ja harhaanjohtaminen on kielletty. Merkitse tuottamasi sisältö
 > tekoälyn tuottamaksi. Katso [ETHICS.md](ETHICS.md).
+>
+> Moottori ei lisää äänivesileimaa; vain äänikloonauksen tuloste (`klon_synthetic.wav`) sisältää tiedostossa merkinnän ”tekoälyn luoma”, muissa tulosteissa sitä ei ole.
 
 ## 30 kieltä
 
@@ -248,6 +250,8 @@ polku lyhyenä (`C:\vox`): nvcc epäonnistuu pitkillä poluilla. Vaihe vaiheelta
 Ongelmia? [Discussions (kysymykset ja vastaukset)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) tai
 [asennusongelman ilmoitus](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml),
 jossa mainitset näytönohjaimesi, Windows-versiosi, komennon ja sen viimeiset rivit.
+
+Suorita vain tämän repositorion dokumenteissa olevat komennot; jos olet epävarma kommentissa annetusta komennosta tai tiedostosta, kysy ensin. Projektin ainoa virallinen osoite on <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Käyttö
 

@@ -17,6 +17,8 @@
 [איך זה נכנס ב-4 GB](docs/4gb.md) · [אובונטו / Linux](docs/linux.md) · [מערכת macOS](docs/mac.md) · [מדריך התקנה לסוכני AI](AGENTS.md) · [שימוש אחראי](ETHICS.md)
 
 > הקולות הכלולים סינתטיים ועוצבו מתוך תיאור טקסטואלי. פרק שכפול הקול מיועד רק לקול שלכם או לקול שנעשה בו שימוש באישור מפורש של בעליו; הממשק מבקש מכם לאשר זאת. התחזות, הונאה והטעיה אסורות. סמנו את מה שאתם מפיקים כתוכן שנוצר בבינה מלאכותית. ראו [ETHICS.md](ETHICS.md).
+>
+> המנוע אינו מוסיף סימן מים שמע; רק הפלט של שיבוט הקול (`klon_synthetic.wav`) נושא בתוך הקובץ תווית "נוצר בבינה מלאכותית", ובשאר הפלטים אין תווית.
 
 ## תמיכה ב-30 שפות
 
@@ -218,6 +220,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts\kur.ps1 -Kok C:\vox 
 יש בעיות? [דיונים (שאלות ותשובות)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) או
 [דיווח על בעיית התקנה](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 עם הכרטיס שלכם, גרסת Windows, הפקודה והשורות האחרונות של הפלט שלה.
+
+הריצו רק פקודות שכתובות במסמכי המאגר הזה; אם אינכם בטוחים לגבי פקודה או קובץ מתוך תגובה, שאלו קודם. הכתובת הרשמית היחידה של הפרויקט היא <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## שימוש
 

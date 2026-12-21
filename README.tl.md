@@ -23,6 +23,8 @@ Aleman, Espanyol, Ruso, Chinese at Hapon.
 > lamang sa sarili mong boses o sa boses na ginagamit nang may malinaw na pahintulot ng may-ari nito; hihilingin ng UI
 > na kumpirmahin mo ang pahintulot na iyon. Bawal ang panggagaya sa ibang tao, panloloko at panlilinlang. Lagyan ng
 > label na AI-generated ang anumang nililikha mo. Tingnan ang [ETHICS.md](ETHICS.md).
+>
+> Walang idinadagdag na audio watermark ang engine; ang output lang ng voice cloning (`klon_synthetic.wav`) ang may tag na "gawa ng AI" sa loob ng file, wala ang ibang output.
 
 ## 30 wika
 
@@ -249,6 +251,8 @@ Hakbang-hakbang na may mga check: [AGENTS.md](AGENTS.md).
 May problema? [Discussions (Q&A)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) o isang
 [install issue](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 kasama ang GPU mo, bersyon ng Windows, ang command at ang mga huling linya ng output nito.
+
+Patakbuhin lamang ang mga command na nakasulat sa mga dokumento ng repository na ito; kung hindi ka sigurado sa command o file na nasa komento, magtanong muna. Ang tanging opisyal na address ng proyektong ito ay <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Paggamit
 

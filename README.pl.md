@@ -20,6 +20,8 @@ w językach angielskim, francuskim, niemieckim, hiszpańskim, rosyjskim, chińsk
 > Dołączone głosy są syntetyczne, zaprojektowane na podstawie opisu tekstowego. Sekcja klonowania głosu służy wyłącznie do
 > twojego własnego głosu lub głosu używanego za wyraźną zgodą jego właściciela; interfejs prosi o potwierdzenie tej zgody.
 > Podszywanie się, oszustwa i wprowadzanie w błąd są zabronione. Oznaczaj to, co wygenerujesz, jako wygenerowane przez AI. Zobacz [ETHICS.md](ETHICS.md).
+>
+> Silnik nie dodaje dźwiękowego znaku wodnego; tylko wynik klonowania głosu (`klon_synthetic.wav`) ma w pliku znacznik „wygenerowane przez AI”, pozostałe wyniki go nie mają.
 
 ## 30 języków
 
@@ -233,6 +235,8 @@ nvcc zawodzi przy długich ścieżkach. Krok po kroku z kontrolami: [AGENTS.md](
 Problemy? [Discussions (Q&A)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) albo
 [zgłoszenie problemu z instalacją](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 z podaniem karty, wersji Windows, polecenia i jego ostatnich wierszy.
+
+Uruchamiaj tylko polecenia zapisane w dokumentach tego repozytorium; jeśli nie masz pewności co do polecenia lub pliku z komentarza, najpierw zapytaj. Jedyny oficjalny adres tego projektu to <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Użycie
 

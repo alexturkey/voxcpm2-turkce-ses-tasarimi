@@ -19,6 +19,8 @@ seçin, sonra o sesle istediğiniz Türkçe metni okutun. Tek komutluk kurulum, 
 > Hazır sesler yapaydır, bir metin tarifinden tasarlanmıştır. Klonlama bölümü yalnız kendi sesiniz ya da sahibinin açık
 > izniyle kullanılır; arayüz izin onayı ister. İzinsiz taklit, dolandırıcılık ve yanıltma yasaktır. Ürettiğiniz sesi
 > yapay zekâ ürünü olarak etiketleyin. Bkz. [ETHICS.md](ETHICS.md).
+>
+> Motor sese filigran gömmez; yalnız ses klonlama çıktısı (`klon_synthetic.wav`) dosyanın içinde "yapay zekâ üretimi" etiketi taşır, diğer çıktılarda etiket yoktur.
 
 ## 30 dil
 
@@ -234,6 +236,8 @@ uzun yolda düşer. Adım adım, kontrollü anlatım: [AGENTS.md](AGENTS.md).
 Sorun mu var? [Discussions (Soru-Cevap)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) ya da
 [kurulum sorunu kaydı](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml):
 ekran kartı, Windows sürümü, komut ve son satırlarıyla.
+
+Yalnız bu repodaki belgelerde yazan komutları çalıştırın; yorumdaki komut ya da dosyadan emin değilseniz sorun. Bu projenin tek resmî adresi: <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Disk düzeni ve kaldırma
 Motor kurulumu tek kök klasörde, `<KOK>` altında durur (`-Kok` parametresi, varsayılan `C:\vox`); kendi verileriniz ve Python ortamı depo klasöründe kalır. Sistem PATH'ine, kullanıcı profiline ve registry'ye hiçbir şey yazılmaz.

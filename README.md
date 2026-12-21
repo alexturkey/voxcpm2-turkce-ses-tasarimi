@@ -20,6 +20,8 @@ Russian, Chinese and Japanese.
 > The bundled voices are synthetic, designed from a text description. The voice cloning section is only for your own
 > voice or a voice used with its owner's explicit permission; the UI asks you to confirm that permission. Impersonation,
 > fraud and deception are prohibited. Label what you generate as AI-generated. See [ETHICS.md](ETHICS.md).
+>
+> The engine adds no audio watermark; only the voice-cloning output (`klon_synthetic.wav`) carries an "AI-generated" tag inside the file, other outputs carry none.
 
 ## 30 languages
 
@@ -234,6 +236,8 @@ nvcc fails on long paths. Step-by-step with checks: [AGENTS.md](AGENTS.md).
 Problems? [Discussions (Q&A)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) or an
 [install issue](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 with your GPU, Windows version, the command and its last lines.
+
+Run only the commands written in this repository's documents; if you are unsure about a command or file posted in a comment, ask first. The only official address of this project is <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Disk layout and removal
 The engine install lives under one root folder, `<KOK>` (the `-Kok` argument, default `C:\vox`); your own data and the Python environment stay in the repository folder. Nothing is written to the system PATH, the user profile or the registry.

@@ -22,6 +22,8 @@ pencerita penutur asli bahasa Inggeris, Perancis, Jerman, Sepanyol, Rusia, Cina 
 > suara anda sendiri atau suara yang digunakan dengan kebenaran jelas daripada pemiliknya; antara muka akan meminta anda
 > mengesahkan kebenaran itu. Penyamaran, penipuan dan perbuatan mengelirukan adalah dilarang. Labelkan hasil yang anda
 > jana sebagai dijana AI. Lihat [ETHICS.md](ETHICS.md).
+>
+> Enjin tidak menambah tera air audio; hanya output pengklonan suara (`klon_synthetic.wav`) membawa tag "dijana oleh AI" di dalam fail, output lain tidak.
 
 ## 30 bahasa
 
@@ -244,6 +246,8 @@ pendek (`C:\vox`): nvcc gagal pada laluan yang panjang. Langkah demi langkah den
 Ada masalah? [Discussions (Q&A)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) atau buka
 [isu pemasangan](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 dengan menyatakan GPU, versi Windows, arahan yang dijalankan dan baris-baris terakhir outputnya.
+
+Jalankan hanya arahan yang ditulis dalam dokumen repositori ini; jika anda tidak pasti tentang arahan atau fail daripada komen, tanya dahulu. Satu-satunya alamat rasmi projek ini ialah <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Penggunaan
 

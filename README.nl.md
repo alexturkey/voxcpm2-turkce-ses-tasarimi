@@ -20,6 +20,8 @@ Frans, Duits, Spaans, Russisch, Chinees en Japans.
 > De meegeleverde stemmen zijn synthetisch, ontworpen op basis van een tekstbeschrijving. Het onderdeel stemklonen is alleen
 > bedoeld voor je eigen stem of een stem die je gebruikt met uitdrukkelijke toestemming van de eigenaar; de interface vraagt
 > je die toestemming te bevestigen. Imitatie, fraude en misleiding zijn verboden. Vermeld bij wat je genereert dat het door AI is gemaakt. Zie [ETHICS.md](ETHICS.md).
+>
+> De engine voegt geen audiowatermerk toe; alleen de uitvoer van stemklonen (`klon_synthetic.wav`) draagt in het bestand een tag "door AI gegenereerd", andere uitvoer niet.
 
 ## 30 talen
 
@@ -233,6 +235,8 @@ nvcc faalt bij lange paden. Stap voor stap met controles: [AGENTS.md](AGENTS.md)
 Problemen? [Discussions (Q&A)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) of een
 [installatie-issue](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 met je GPU, Windows-versie, het commando en de laatste regels van de uitvoer.
+
+Voer alleen de opdrachten uit die in de documenten van deze repository staan; twijfelt u aan een opdracht of bestand uit een reactie, vraag het dan eerst. Het enige officiële adres van dit project is <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Gebruik
 

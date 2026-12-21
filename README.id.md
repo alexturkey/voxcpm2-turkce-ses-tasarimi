@@ -22,6 +22,8 @@ Turki dan tujuh narator penutur asli bahasa Inggris, Prancis, Jerman, Spanyol, R
 > suara yang digunakan dengan izin jelas dari pemiliknya; antarmuka akan memintamu mengonfirmasi izin tersebut.
 > Peniruan identitas, penipuan, dan penyesatan dilarang. Beri label bahwa hasil yang kamu buat dihasilkan oleh AI.
 > Lihat [ETHICS.md](ETHICS.md).
+>
+> Mesin tidak menambahkan watermark audio; hanya keluaran kloning suara (`klon_synthetic.wav`) yang membawa tag "dibuat oleh AI" di dalam berkas, keluaran lain tidak.
 
 ## 30 bahasa
 
@@ -243,6 +245,8 @@ demi langkah dengan pemeriksaan: [AGENTS.md](AGENTS.md).
 Ada masalah? [Discussions (Q&A)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) atau buat
 [issue instalasi](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 dengan menyertakan GPU, versi Windows, perintah yang dijalankan, dan baris-baris terakhir keluarannya.
+
+Jalankan hanya perintah yang tertulis di dokumen repositori ini; jika ragu soal perintah atau berkas dari sebuah komentar, tanyakan dulu. Satu-satunya alamat resmi proyek ini adalah <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Penggunaan
 

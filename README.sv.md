@@ -22,6 +22,8 @@ berättare med engelska, franska, tyska, spanska, ryska, kinesiska och japanska 
 > din egen röst eller en röst som används med ägarens uttryckliga tillstånd; gränssnittet ber dig bekräfta detta
 > tillstånd. Imitation, bedrägeri och vilseledning är förbjudet. Märk det du genererar som AI-genererat. Se
 > [ETHICS.md](ETHICS.md).
+>
+> Motorn lägger inte till någon ljudvattenstämpel; bara utdata från röstkloning (`klon_synthetic.wav`) har en märkning ”AI-genererad” i filen, övriga utdata har ingen.
 
 ## 30 språk
 
@@ -240,6 +242,8 @@ och bygger för ditt grafikkort (`-Mimari native`, standard; eller t.ex. `-Mimar
 Problem? [Discussions (frågor och svar)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) eller ett
 [installationsärende](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 med ditt grafikkort, Windows-version, kommandot och dess sista rader.
+
+Kör bara de kommandon som står i det här repositoriets dokument; är du osäker på ett kommando eller en fil från en kommentar, fråga först. Projektets enda officiella adress är <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Användning
 

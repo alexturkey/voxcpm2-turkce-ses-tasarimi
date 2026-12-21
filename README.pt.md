@@ -20,6 +20,8 @@ russo, chinês e japonês.
 > As vozes incluídas são sintéticas, criadas a partir de uma descrição em texto. A seção de clonagem de voz é só para a sua
 > própria voz ou para uma voz usada com a permissão explícita do dono; a interface pede que você confirme essa permissão.
 > Passar-se por outra pessoa, fraude e engano são proibidos. Identifique o que você gerar como gerado por IA. Veja [ETHICS.md](ETHICS.md).
+>
+> O motor não adiciona marca de água áudio; só a saída da clonagem de voz (`klon_synthetic.wav`) traz no ficheiro uma etiqueta de "gerado por IA", as outras saídas não.
 
 ## 30 idiomas
 
@@ -233,6 +235,8 @@ o nvcc falha com caminhos longos. Passo a passo com verificações: [AGENTS.md](
 Problemas? [Discussions (Q&A)](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/discussions) ou uma
 [issue de instalação](https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi/issues/new?template=kurulum-sorunu.yml)
 com a sua GPU, a versão do Windows, o comando e as últimas linhas da saída.
+
+Execute apenas os comandos escritos nos documentos deste repositório; se tiver dúvidas sobre um comando ou ficheiro publicado num comentário, pergunte primeiro. O único endereço oficial deste projeto é <https://github.com/alexturkey/voxcpm2-turkce-ses-tasarimi>
 
 ## Uso
 
